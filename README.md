@@ -7,6 +7,9 @@ A high-performance, GPU-accelerated implementation of Conway's Game of Life usin
 ![LWJGL](https://img.shields.io/badge/LWJGL-3.3.3-blue)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
 
+<img width="2798" height="1711" alt="image" src="https://github.com/user-attachments/assets/170ef6ca-f526-49d4-8689-635315d65695" />
+
+
 ## 🎮 Features
 
 - **Real-time GPU Rendering**: Utilizes OpenGL for hardware-accelerated graphics
